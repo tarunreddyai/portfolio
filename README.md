@@ -1,4 +1,4 @@
-# 🧠 Tarun Reddy – Personal Portfolio
+# 🧠 Tarun – Personal Portfolio
 
 Welcome to my personal portfolio – a showcase of my work as a Full-Stack AI Engineer, with projects spanning machine learning, generative AI, NLP, and web development.
 

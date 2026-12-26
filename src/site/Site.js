@@ -1,6 +1,6 @@
 import React, {useContext, useEffect} from "react";
 import StyleContext from "../contexts/StyleContext";
-import {blogSection} from "../portfolio";
+import {achievementSection, blogSection} from "../portfolio";
 import {profile} from "./content";
 import {
   Hero,
@@ -18,7 +18,12 @@ const sections = [
   {id: "projects", label: "Projects", Component: Projects},
   {id: "skills", label: "Skills", Component: Skills},
   {id: "education", label: "Education", Component: Education},
-  {id: "certifications", label: "Certifications", Component: Certifications},
+  {
+    id: "certifications",
+    label: "Certifications",
+    Component: Certifications,
+    enabled: achievementSection.display
+  },
   {
     id: "writing",
     label: "Writing",

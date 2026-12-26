@@ -20,7 +20,7 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Tarun Reddy",
+  username: "Tarun",
   title: "Hey all, I'm Tarun",
   subTitle: emoji(
     "AI/ML Engineer with 5+ years of combined professional and internship experience designing, developing, and deploying scalable machine learning and generative AI solutions across healthcare, clinical research, and enterprise technology domains."
@@ -38,7 +38,6 @@ const socialMediaLinks = {
   gmail: "tarunreddythandu@gmail.com",
   //gitlab: "https://gitlab.com/saadpasta",
   //facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@tarutornado",
   //stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
@@ -339,7 +338,7 @@ const achievementSection = {
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Blogs Section
@@ -357,7 +356,7 @@ const blogSection = {
         "In the mood to explore some interesting builtin functions in PyTorch? Here, they are..."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections

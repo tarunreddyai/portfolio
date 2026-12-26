@@ -5,7 +5,6 @@ env:
   # Pinned GitHub repos are off. To show them, set this to "true" and add
   # REACT_APP_GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_TOKEN }} (public-repo read access).
   USE_GITHUB_DATA: "false"
-  MEDIUM_USERNAME: "tarutornado" # Change this to your medium username
 on:
   workflow_dispatch:
   push:

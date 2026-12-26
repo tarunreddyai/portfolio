@@ -12,8 +12,8 @@ import {
 export const photo = null;
 
 export const profile = {
-  name: "Tarun Reddy Thandu",
-  initials: "TT",
+  name: "Tarun",
+  initials: "T",
   tagline: "hello world — I'm",
   summary: [
     "AI/ML Engineer with 5+ years of combined professional and internship experience designing, developing, and deploying scalable machine learning and generative AI solutions across healthcare, clinical research, and enterprise technology domains. Proficient in Python, Deep Learning, NLP, MLOps, LLM development, advanced prompt engineering, multi-agent orchestration, and retrieval-augmented generation (RAG). Experienced in building end-to-end ML pipelines, tool-enabled autonomous agents, agentic AI observability and monitoring, AI guardrails, Generative AI and Agentic AI evaluation, structured LLM outputs, and production-ready inference services. Demonstrated ability to improve model performance by 25%, reduce operational costs, and deliver reliable, scalable AI solutions that drive measurable business value."
