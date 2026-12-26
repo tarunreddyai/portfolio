@@ -2,8 +2,9 @@ name: Build and Deploy
 env:
   CI: false
   GITHUB_USERNAME: ${{ github.repository_owner }}
-  REACT_APP_GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_TOKEN }} # Personal token with public-repo read access, so pinned repo data resolves
-  USE_GITHUB_DATA: "true"
+  # Pinned GitHub repos are off. To show them, set this to "true" and add
+  # REACT_APP_GITHUB_TOKEN: ${{ secrets.PROFILE_GITHUB_TOKEN }} (public-repo read access).
+  USE_GITHUB_DATA: "false"
   MEDIUM_USERNAME: "tarutornado" # Change this to your medium username
 on:
   workflow_dispatch:
@@ -12,8 +13,13 @@ on:
       - main
   schedule:
     - cron: "0 12 * * 1" # see https://docs.github.com/en/actions/reference/events-that-trigger-workflows#scheduled-events
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout 🛎️
@@ -33,9 +39,22 @@ jobs:
         run: |
           npm install
           npm run build
-      - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@v4
+      - name: Upload site 📦
+        uses: actions/upload-pages-artifact@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }} # This is provided by GitHub.
-          BRANCH: gh-pages # The branch the action should deploy to.
-          FOLDER: build # The folder the action should deploy.
+          path: build
+
+  # Needs Settings > Pages > Source set to "GitHub Actions".
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy 🚀
+        id: deployment
+        uses: actions/deploy-pages@v4

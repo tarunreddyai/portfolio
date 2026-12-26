@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio – a showcase of my work as a Full-Stack AI Engineer, with projects spanning machine learning, generative AI, NLP, and web development.
 
-> 🔗 **Live Site**: [https://TarunReddy77.github.io/portfolio](https://TarunReddy77.github.io/portfolio)
+> 🔗 **Live Site**: [https://tarunreddyai.github.io/portfolio](https://tarunreddyai.github.io/portfolio)
 
 ---
 
@@ -41,7 +41,7 @@ Feel free to reach out via:
 
 - 📧 Email: [tarutornado@gmail.com](mailto:tarutornado@gmail.com)
 - 💼 [LinkedIn](https://linkedin.com/in/tarun-reddy)
-- 🌐 [Portfolio](https://TarunReddy77.github.io/portfolio)
+- 🌐 [Portfolio](https://tarunreddyai.github.io/portfolio)
 
 ---
 
