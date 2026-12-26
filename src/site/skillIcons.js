@@ -55,6 +55,18 @@ const byLabel = {
   Elasticsearch: "elasticsearch",
   "Hugging Face Transformers": "huggingface",
   Weaviate: "g-database-zap",
+  Pandas: "pandas",
+  NumPy: "numpy",
+  PySpark: "apachespark",
+  "Apache Airflow": "apacheairflow",
+  Flask: "flask",
+  pytest: "pytest",
+  MySQL: "mysql",
+  OpenRouter: "openrouter",
+  GitHub: "github",
+  "GitHub Actions": "githubactions",
+  Linux: "linux",
+  Jira: "jira",
   // AWS-owned products without a logo of their own
   "AWS Bedrock": "aws",
   "Amazon Bedrock": "aws",
@@ -76,8 +88,16 @@ const byLabel = {
   "Strands Agents SDK": "g-bot",
   "A2A Protocol": "g-messages-square",
   Langfuse: "g-activity",
-  Pydantic: "g-shield-check",
+  Pydantic: "pydantic",
   RAG: "g-library",
+  ChromaDB: "g-database-zap",
+  "Vector Search": "g-database-zap",
+  "LLM Fine-Tuning": "g-sliders-horizontal",
+  "Hyperparameter Tuning": "g-sliders-horizontal",
+  "Multi-Agent Systems": "g-bot",
+  "Agent Guardrails": "g-shield-check",
+  "REST APIs": "g-webhook",
+  Agile: "g-kanban",
   "Fine-tuning": "g-sliders-horizontal",
   RLHF: "g-thumbs-up",
   REST: "g-webhook",
@@ -95,7 +115,10 @@ const darkBrand = new Set([
   "opentelemetry",
   "apachekafka",
   "angular",
-  "django"
+  "django",
+  "github",
+  "numpy",
+  "pandas"
 ]);
 
 export function iconFor(label) {

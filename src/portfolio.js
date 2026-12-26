@@ -23,7 +23,7 @@ const greeting = {
   username: "Tarun Reddy",
   title: "Hey all, I'm Tarun",
   subTitle: emoji(
-    "AI/Software Engineer building production LLM security systems: agent orchestration (LangGraph, MCP), retrieval-augmented generation, and the guardrails that keep agentic AI safe. Currently at PointGuard AI. MS in AI from Northeastern (3.96 GPA). Python, PyTorch, FastAPI, LangGraph, MCP, RAG."
+    "AI/ML Engineer with 5+ years of combined professional and internship experience designing, developing, and deploying scalable machine learning and generative AI solutions across healthcare, clinical research, and enterprise technology domains."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1_zKC_Tv_1jWh_FEzV7D8TCGcp7zjQ0mo/view?usp=sharing", // Set to empty to hide the button
@@ -49,45 +49,10 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle:
-    "AI/SOFTWARE ENGINEER BUILDING LLM SECURITY, AGENTIC SYSTEMS, AND PRODUCTION AI INFRASTRUCTURE",
-  skills: [
-    emoji(
-      "⚡ Design and develop end-to-end GenAI applications and intelligent chatbots powered by LLMs, Retrieval-Augmented Generation (RAG), and vector databases"
-    ),
-    emoji(
-      "⚡ Build scalable full stack web apps with React, Node.js, FastAPI, and Python, integrating cutting-edge AI models and APIs"
-    ),
-    emoji(
-      "⚡ Architect, deploy, and manage cloud-native applications on AWS, leveraging tools like Docker and CI/CD for robust, production-ready systems"
-    ),
-    emoji(
-      "⚡ Collaborate across global teams to deliver seamless user experiences, integrating third-party APIs and modern frontend technologies"
-    ),
-    emoji(
-      "⚡ Experienced with LangChain, Pinecone, OpenAI, Crew AI, and building multimodal, agentic AI workflows"
-    )
-  ],
-
-  softwareSkills: [
-    {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
-    {skillName: "JavaScript", fontAwesomeClassname: "fab fa-js"},
-    {skillName: "React", fontAwesomeClassname: "fab fa-react"},
-    {skillName: "Node.js", fontAwesomeClassname: "fab fa-node"},
-    {skillName: "FastAPI", fontAwesomeClassname: "fas fa-bolt"}, // Custom icon
-    {skillName: "LangChain", fontAwesomeClassname: "fas fa-link"},
-    {skillName: "LangGraph", fontAwesomeClassname: "fas fa-project-diagram"},
-    {skillName: "MCP", fontAwesomeClassname: "fas fa-plug"}, // Custom icon
-    {skillName: "OpenAI", fontAwesomeClassname: "fas fa-robot"}, // Custom icon
-    {skillName: "Pinecone", fontAwesomeClassname: "fas fa-database"},
-    {skillName: "Docker", fontAwesomeClassname: "fab fa-docker"},
-    {skillName: "AWS", fontAwesomeClassname: "fab fa-aws"},
-    {skillName: "SQL/NoSQL", fontAwesomeClassname: "fas fa-database"},
-    {skillName: "PostgreSQL", fontAwesomeClassname: "fas fa-database"},
-    {skillName: "MongoDB", fontAwesomeClassname: "fas fa-leaf"}, // Custom icon
-    {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
-    {skillName: "CI/CD", fontAwesomeClassname: "fas fa-tools"} // Custom icon
-  ],
+  subTitle: "",
+  skills: [],
+  // The skills shown on the site are in src/site/content.js.
+  softwareSkills: [],
   display: true
 };
 
@@ -127,32 +92,7 @@ const educationInfo = {
 
 const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
-  experience: [
-    {
-      Stack: "Frontend (Vue, React, JavaScript, HTML/CSS)",
-      progressPercentage: "60%"
-    },
-    {
-      Stack: "Backend (Node.js, FastAPI, Python)",
-      progressPercentage: "90%"
-    },
-    {
-      Stack: "AI/ML & GenAI (LLMs, LangChain, RAG)",
-      progressPercentage: "85%"
-    },
-    {
-      Stack: "Cloud & DevOps (AWS, Docker, CI/CD)",
-      progressPercentage: "75%"
-    },
-    {
-      Stack: "Databases (PostgreSQL, MongoDB, Pinecone)",
-      progressPercentage: "75%"
-    },
-    {
-      Stack: "Programming Languages (Python, Java, JavaScript, SQL)",
-      progressPercentage: "85%"
-    }
-  ],
+  experience: [],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
 };
 
@@ -162,101 +102,90 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "PointGuard AI",
-      companylogo: require("./assets/images/pointguardLogo.png"),
-      date: "Aug 2025 - Present",
-      desc: "Building endpoint security and governance for the agentic era.",
+      role: "AI / ML Engineer",
+      company: "Unlearn.AI",
+      date: "Jun 2025 – Present",
+      desc: "San Francisco, CA",
       descBullets: [
-        'Building "Agent Mission Control": a scanner that sweeps enterprise endpoints to inventory AI agents, tools, and MCP servers, then flags malicious patterns, prompt injection, and data exfiltration.',
-        "Built a four-tier classification pipeline that discovers shadow AI and publishes a continuously-crawled knowledge base of 30,000+ AI tools scored by risk.",
-        "Trained and evaluated detection and guardrail models: 99.7% detection at a 2% false-positive rate against the OWASP LLM Top 10.",
-        "Engineered stateful multi-agent orchestration (LangGraph, MCP servers) deployed as a LiteLLM proxy plugin with zero-downtime cutover.",
-        "Built a high-throughput LLM observability pipeline (OpenTelemetry, ClickHouse) with real-time anomaly alerting."
+        "Architected scalable machine learning pipelines for patient digital twin development, integrating longitudinal clinical datasets and generative modeling techniques, improving patient outcome prediction accuracy by 24%.",
+        "Optimized deep learning architectures through hyperparameter tuning, feature selection, and distributed training, reducing model training time by 32% and accelerating experimentation cycles for clinical research teams.",
+        "Established automated MLOps workflows using MLflow, Docker, AWS, and CI/CD, incorporating agentic AI observability, execution tracing, and production monitoring, reducing model deployment time by 40%.",
+        "Engineered generative models for longitudinal patient data simulation, enabling researchers to evaluate 15+ clinical trial scenarios and supporting evidence-based decisions around trial design and resource allocation.",
+        "Orchestrated multi-agent deployment and orchestration workflows using LangGraph, advanced prompt engineering, tool calling, and structured outputs, incorporating human-in-the-loop validation and AI guardrails to automate clinical research tasks.",
+        "Designed retrieval-augmented generation pipelines incorporating embeddings, semantic search, and Generative AI and Agentic AI evaluation frameworks to assess groundedness, contextual relevance, hallucinations, and response quality.",
+        "Implemented modular backend services using Python, FastAPI, Pydantic, and REST APIs, incorporating request validation, exception handling, and reusable inference components to support scalable application integration.",
+        "Fine-tuned large language models using SFT and LoRA/QLoRA, exploring RLHF and RLVR techniques to strengthen domain-specific response quality, reasoning capabilities, and alignment with clinical research requirements.",
+        "Resolved production inference bottlenecks through model optimization, distributed processing, and resource utilization analysis, reducing inference latency by 35% and infrastructure costs by 18% across clinical workloads."
+      ],
+      chips: [
+        "Python",
+        "LangGraph",
+        "RAG",
+        "LoRA/QLoRA",
+        "RLHF",
+        "FastAPI",
+        "Pydantic",
+        "REST APIs",
+        "MLflow",
+        "Docker",
+        "AWS",
+        "CI/CD"
       ]
     },
     {
-      role: "Full-Stack AI Engineer",
-      company: "HerHeard",
-      companylogo: require("./assets/images/herheardLogo.png"), // <-- Add your logo image
+      role: "AI / ML Engineer Intern",
+      company: "Iterative Scopes",
       date: "Sep 2024 – Dec 2024",
-      desc: "MIT-based startup; built LLM-powered GenAI chatbot and core app features.",
+      desc: "Boston, MA",
       descBullets: [
-        "Built a GenAI-powered assistant for women’s health, leveraging curated clinical research to provide personalized fibroid care support.",
-        "Developed a responsive dashboard and delivered full-stack LLM features, integrating backend services with a user-focused frontend.",
-        "Evaluated and deployed commercial/open-source LLMs using prompt engineering, and collaborated with stakeholders on feature strategy."
+        "Developed computer vision models using PyTorch, CNNs, and transfer learning for endoscopic image analysis, achieving 94% detection accuracy and supporting automated identification of gastrointestinal abnormalities.",
+        "Evaluated medical imaging models across 5,000+ annotated images using precision, recall, F1-score, and intersection over union, identifying prediction inconsistencies and supporting clinical model validation activities.",
+        "Automated image preprocessing and augmentation workflows using OpenCV and Python, improving model generalization by 16% and reducing performance inconsistencies across diverse medical imaging conditions and environments.",
+        "Documented model evaluation results, prediction inconsistencies, and preprocessing methodologies, supporting reproducible experimentation and collaboration between engineering teams and clinical researchers during medical imaging model development."
+      ],
+      chips: ["Python", "PyTorch", "OpenCV", "CNN", "Transfer Learning"]
+    },
+    {
+      role: "ML Engineer",
+      company: "HyperVerge",
+      date: "Sep 2020 – Dec 2022",
+      desc: "Bangalore, India",
+      descBullets: [
+        "Built deep learning models for facial recognition and biometric identity verification using TensorFlow and OpenCV, achieving 98% verification accuracy and strengthening digital customer onboarding reliability.",
+        "Formulated liveness detection algorithms incorporating image classification and feature extraction techniques, reducing fraudulent authentication attempts by 27% and strengthening security across enterprise digital identity verification workflows.",
+        "Integrated OCR models into automated identity document processing pipelines, achieving 96% text extraction accuracy and reducing manual verification effort by 35% across digital customer onboarding operations.",
+        "Enhanced image classification performance through data augmentation, hard example mining, and transfer learning, reducing classification errors by 22% across inconsistent lighting conditions and image quality variations.",
+        "Deployed containerized machine learning models through Python-based backend services and REST APIs, supporting 50,000+ daily verification requests while maintaining reliable inference performance and scalable enterprise integration.",
+        "Investigated false acceptance and rejection patterns through systematic error analysis and threshold calibration, reducing false rejection rates by 19% and improving legitimate customer onboarding experiences."
+      ],
+      chips: [
+        "Python",
+        "TensorFlow",
+        "OpenCV",
+        "OCR",
+        "Transfer Learning",
+        "REST APIs"
       ]
     },
     {
-      role: "Head Teaching Assistant – Natural Language Processing",
-      company: "Northeastern University",
-      companylogo: require("./assets/images/northeasternUniversityNonTransparentLogo.jpg"), // <-- Add your logo image
-      date: "Sep 2023 – May 2025",
-      desc: "MS in AI; led course operations and mentorship for graduate NLP cohorts.",
+      role: "ML Intern",
+      company: "Gramener",
+      date: "Jul 2019 – Aug 2020",
+      desc: "Hyderabad, India",
       descBullets: [
-        "Managed a team of TAs and coordinated instruction for 200+ graduate students across 4 semesters of CS 6120: NLP, enhancing course delivery and engagement.",
-        "Designed and graded assignments on transformers, embeddings, and sequence models using Python, PyTorch, and Hugging Face; led interactive code walks and implemented automated grading workflows.",
-        "Led recitations and office hours, offering technical guidance, project support, and mentorship, while collaborating with faculty on curriculum updates."
-      ]
-    },
-    {
-      role: "Specialist Programmer",
-      company: "Infosys",
-      companylogo: require("./assets/images/infosysLogo.jpg"),
-      date: "Sep 2021 – Jan 2023",
-      desc: "Full-stack development for Apple client in DevSecOps environment.",
-      descBullets: [
-        "Built NLP-driven services for classification, entity recognition, and ticket routing to streamline compliance and support workflows.",
-        "Integrated ML capabilities into enterprise portals and dashboards, enhancing decision support and reducing manual review effort.",
-        "Collaborated with cross-functional teams to deploy scalable AI solutions for a Fortune 100 tech client, supporting global engineering ops."
-      ]
-    },
-    {
-      role: "Software Engineer Intern",
-      company: "Srisys Inc.",
-      companylogo: require("./assets/images/srisysLogo.jpeg"), // <-- Add your logo image
-      date: "Mar 2021 – Aug 2021",
-      desc: "ERP extensions and cloud app development.",
-      descBullets: [
-        "Developed ERP extensions and cloud-based apps using Java, Spring Boot, Angular, and PostgreSQL; built CI/CD pipelines with Jenkins and Puppet.",
-        "Integrated AWS services for scalable backend solutions; delivered custom features for clients in manufacturing and healthcare sectors.",
-        "Collaborated with cross-functional teams to ensure timely delivery of robust and maintainable solutions meeting client requirements."
-      ]
-    },
-    {
-      role: "Research Intern",
-      company: "IIT Hyderabad (VIGIL Lab)",
-      companylogo: require("./assets/images/iithLogo.png"), // <-- Add your logo image
-      date: "Aug 2021 – Feb 2022",
-      desc: "Computer Vision with Prof. Dr. Chalavadi Krishna Mohan.",
-      descBullets: [
-        "Conducted research on object detection, dilation, and attention networks using PyTorch, TensorFlow, Keras, and OpenCV; contributed to computer vision advancements.",
-        "Built and evaluated ML pipelines for video data, enhancing model performance with advanced preprocessing and deep learning architectures.",
-        "Validated results through rigorous testing and applied state-of-the-art techniques on academic datasets in collaboration with the VIGIL Lab."
-      ]
-    },
-    {
-      role: "Research Associate",
-      company: "IIT Indore",
-      companylogo: require("./assets/images/iitiLogo.png"), // <-- Add your logo image
-      date: "Jul 2020 – Nov 2020",
-      desc: "DSP hardware security research under Prof. Anirban Sengupta.",
-      descBullets: [
-        "Developed method for DSP hardware IP piracy prevention by generating palmprint biometrics-based digital signatures and embedding them in RTL design.",
-        "Altered register allocation for enhanced security, resulting in a peer-reviewed IEEE Transactions on Consumer Electronics publication.",
-        "Collaborated with interdisciplinary teams to validate novel hardware security solutions and document reproducible design methodologies."
-      ]
-    },
-    {
-      role: "Research Intern",
-      company: "IIT Indore",
-      companylogo: require("./assets/images/iitiLogo.png"), // <-- Add your logo image
-      date: "May 2019 – Jul 2019",
-      desc: "Fault tolerance & optimization in DSP cores (Prof. Anirban Sengupta).",
-      descBullets: [
-        "Worked on transient fault tolerance in DSP cores using compiler-driven transformations and simulated annealing for floorplanning optimization.",
-        "Applied AI search methods such as hill climbing and particle swarm optimization to improve delay, area, and power metrics in VLSI systems.",
-        "Documented improvements in DSP core reliability and efficiency, contributing to ongoing research in digital hardware design optimization."
+        "Conducted exploratory data analysis on 100,000+ records using Python, Pandas, NumPy, and SQL, identifying data inconsistencies and business trends supporting enterprise analytics and predictive modeling initiatives.",
+        "Constructed supervised machine learning models using Scikit-learn, regression, and classification algorithms, improving baseline prediction accuracy by 15% and supporting analytical solution development for business use cases.",
+        "Produced 8+ analytical dashboards and visualization reports using Matplotlib, Seaborn, and statistical analysis, improving stakeholder visibility into operational performance and supporting evidence-based business decision-making.",
+        "Prepared reusable Python scripts and SQL queries for data cleaning, feature extraction, and dataset validation, supporting consistent data preparation and reproducible machine learning experimentation workflows."
+      ],
+      chips: [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Matplotlib",
+        "Seaborn"
       ]
     }
   ]
