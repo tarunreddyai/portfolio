@@ -39,8 +39,8 @@ Designed to be **clean**, **fast**, and **mobile-responsive**.
 
 Feel free to reach out via:
 
-- 📧 Email: [tarutornado@gmail.com](mailto:tarutornado@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/tarun-reddy)
+- 📧 Email: [tarunreddythandu@gmail.com](mailto:tarunreddythandu@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/tarun-reddy-ai/)
 - 🌐 [Portfolio](https://tarunreddyai.github.io/portfolio)
 
 ---

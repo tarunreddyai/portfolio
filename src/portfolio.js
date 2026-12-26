@@ -33,9 +33,9 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/TarunReddy77",
-  linkedin: "https://www.linkedin.com/in/tarun-r-15558a431/",
-  gmail: "tarunthandu@gmail.com",
+  github: "https://github.com/tarunreddyai",
+  linkedin: "https://www.linkedin.com/in/tarun-reddy-ai/",
+  gmail: "tarunreddythandu@gmail.com",
   //gitlab: "https://gitlab.com/saadpasta",
   //facebook: "https://www.facebook.com/saad.pasta7",
   medium: "https://medium.com/@tarutornado",
@@ -405,8 +405,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+1-8576934743",
-  email_address: "tarunthandu@gmail.com"
+  number: "+1-857-228-8973",
+  email_address: "tarunreddythandu@gmail.com"
 };
 
 // Twitter Section
