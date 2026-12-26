@@ -405,7 +405,7 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+1-857-228-8973",
+  number: "+1-628-203-4363",
   email_address: "tarunreddythandu@gmail.com"
 };
 
